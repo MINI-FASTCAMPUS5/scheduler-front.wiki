@@ -1,1 +1,1 @@
-오른족 Table of content를 확인해주세요!
+오른쪽 Table of content에서 필요한 내용을 확인해주세요!
